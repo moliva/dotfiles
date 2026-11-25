@@ -152,8 +152,8 @@ bind C-f run "tmux-fuzzy-find-window"
 # fuzzy finds a session
 bind \' run "tmux-fuzzy-find-session"
 
-# popup editing the aws config (bound to wezterm CMD+SHIFT+E)
-bind U display-popup -E -w 80% -h 80% "nvim ~/.aws/config"
+# popup editing the aws config (bound to wezterm CMD+SHIFT+E). prefix U is tpm's update_plugins, so use V.
+bind V display-popup -E -w 80% -h 80% "nvim ~/.aws/config"
 
 # makes a 3 pane split for editor, server and console in the current window
 bind M run "tmux split-window -v -p 30 -c '#{pane_current_path}' && tmux split-window -h -p 50 -c '#{pane_current_path}' && tmux select-pane -t 1"
