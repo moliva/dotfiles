@@ -283,6 +283,13 @@ local config = {
       action = keys.multiple_actions("vim .\r"),
     },
 
+    -- popup window editing the aws config (tmux binding: prefix U)
+    {
+      mods = "CMD|SHIFT",
+      key = "e",
+      action = keys.tmux_prefixed_key({ mods = "SHIFT", key = "u" }),
+    },
+
     -- alternate window tmux
     {
       mods = "CMD",
