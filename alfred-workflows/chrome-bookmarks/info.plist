@@ -6,20 +6,6 @@
 	<string>com.moliva.chrome-bookmarks</string>
 	<key>category</key>
 	<string>Productivity</string>
-	<key>createdby</key>
-	<string>moliva</string>
-	<key>description</key>
-	<string>Search bookmarks across all Chrome profiles and open them in their source profile</string>
-	<key>name</key>
-	<string>Chrome Bookmarks (all profiles)</string>
-	<key>readme</key>
-	<string>Keyword: cb
-
-↩ open in the bookmark's own Chrome profile
-⌘↩ copy URL
-⌥ show the full URL
-
-Set the workflow variable "profiles" to a comma-separated list of profile directories or names (e.g. "Default,Profile 2") to limit which profiles are searched. Empty means all.</string>
 	<key>connections</key>
 	<dict>
 		<key>A1B2C3D4-0001-4000-8000-SCRIPTFILTER</key>
@@ -56,6 +42,14 @@ Set the workflow variable "profiles" to a comma-separated list of profile direct
 			</dict>
 		</array>
 	</dict>
+	<key>createdby</key>
+	<string>moliva</string>
+	<key>description</key>
+	<string>Search bookmarks across all Chrome profiles and open them in their source profile</string>
+	<key>disabled</key>
+	<false/>
+	<key>name</key>
+	<string>Chrome Bookmarks (all profiles)</string>
 	<key>objects</key>
 	<array>
 		<dict>
@@ -64,7 +58,7 @@ Set the workflow variable "profiles" to a comma-separated list of profile direct
 				<key>alfredfiltersresults</key>
 				<true/>
 				<key>alfredfiltersresultsmatchmode</key>
-				<integer>0</integer>
+				<integer>2</integer>
 				<key>argumenttreatemptyqueryasnil</key>
 				<true/>
 				<key>argumenttrimmode</key>
@@ -131,6 +125,14 @@ Set the workflow variable "profiles" to a comma-separated list of profile direct
 			<integer>2</integer>
 		</dict>
 	</array>
+	<key>readme</key>
+	<string>Keyword: cb
+
+↩ open in the bookmark's own Chrome profile
+⌘↩ copy URL
+⌥ show the full URL
+
+Set the workflow variable "profiles" to a comma-separated list of profile directories or names (e.g. "Default,Profile 2") to limit which profiles are searched. Empty means all.</string>
 	<key>uidata</key>
 	<dict>
 		<key>A1B2C3D4-0001-4000-8000-SCRIPTFILTER</key>
