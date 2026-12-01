@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bundleid</key>
+	<string>com.moliva.slack-search</string>
+	<key>category</key>
+	<string>Internet</string>
+	<key>connections</key>
+	<dict>
+		<key>88E22520-EF63-4D3D-BCF8-87B8C45777B4</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>836817A4-94F5-4E01-92B2-9FBF4BF64AC5</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+	</dict>
+	<key>createdby</key>
+	<string>moliva</string>
+	<key>description</key>
+	<string>Jump to a Slack channel or direct message</string>
+	<key>disabled</key>
+	<false/>
+	<key>name</key>
+	<string>Slack Search</string>
+	<key>objects</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>0</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<false/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>{var:keyword}</string>
+				<key>queuedelaycustom</key>
+				<integer>1</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>2</integer>
+				<key>runningsubtext</key>
+				<string>Loading Slack conversations…</string>
+				<key>script</key>
+				<string>/usr/bin/python3 slack_jump.py "$1"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>channel or person</string>
+				<key>title</key>
+				<string>Jump to Slack</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>88E22520-EF63-4D3D-BCF8-87B8C45777B4</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>/bin/bash open.sh "$1"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>836817A4-94F5-4E01-92B2-9FBF4BF64AC5</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+	</array>
+	<key>readme</key>
+	<string>Jump to a Slack channel or direct message.
+
+sl general          → #general
+sl platform         → channels whose name contains "platform"
+sl grace hopper     → the DM with Grace Hopper (every word must match)
+sl @gh              → the DM with handle "gh"
+
+↩ opens the conversation in the Slack app · ⌘C copies the web link
+
+The list comes from your Slack MCP server. Set its URL and your Team ID in Configure Workflow, then
+type the keyword and press ↩ on "Sign in to Slack" once. The list refreshes itself in the background.</string>
+	<key>uidata</key>
+	<dict>
+		<key>88E22520-EF63-4D3D-BCF8-87B8C45777B4</key>
+		<dict>
+			<key>xpos</key>
+			<real>30.0</real>
+			<key>ypos</key>
+			<real>100.0</real>
+		</dict>
+		<key>836817A4-94F5-4E01-92B2-9FBF4BF64AC5</key>
+		<dict>
+			<key>xpos</key>
+			<real>330.0</real>
+			<key>ypos</key>
+			<real>100.0</real>
+		</dict>
+	</dict>
+	<key>userconfigurationconfig</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>sl</string>
+				<key>placeholder</key>
+				<string></string>
+				<key>required</key>
+				<true/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Keyword to jump to Slack.</string>
+			<key>label</key>
+			<string>Keyword</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>keyword</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>https://mcp.example.com/v1/servers/slack/mcp</string>
+				<key>required</key>
+				<true/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>URL of the Slack MCP server (the one Claude Code uses; claude mcp get shows it). You sign in to it once, in your browser.</string>
+			<key>label</key>
+			<string>MCP server URL</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>SLACK_MCP_URL</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>T0123ABCD</string>
+				<key>required</key>
+				<true/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Your workspace's Team ID, the T… (E… on Enterprise Grid) in app.slack.com/client/T…/… when Slack is open in a browser. The slack:// links need it.</string>
+			<key>label</key>
+			<string>Team ID</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>SLACK_TEAM</string>
+		</dict>
+	</array>
+	<key>version</key>
+	<string>1.0.0</string>
+	<key>webaddress</key>
+	<string></string>
+</dict>
+</plist>

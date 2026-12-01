@@ -15,6 +15,7 @@ workflow's README says otherwise.
 | [GitHub Search](github-search/) | `gh` | Open repos; search PRs, review requests, issues, code and commits |
 | [incident.io](incident-io/) | `inc` | Open incidents by number, on-call schedules, escalations and alerts |
 | [Linear Search](linear-search/) | `ln` | Open issues, search, create issues, find projects |
+| [Slack Search](slack-search/) | `sl` | Jump to a Slack channel or direct message, using your Slack MCP server (needs Bun) |
 | [Solana Explorer](solana-explorer/) | `sol` | Open transactions, accounts, tokens and blocks |
 
 Org-, team- and account-specific values (hosts, org slugs, API keys) are workflow configuration, set in Alfred
