@@ -17,6 +17,7 @@ workflow's README says otherwise.
 | [Linear Search](linear-search/) | `ln` | Open issues, search, create issues, find projects |
 | [Slack Search](slack-search/) | `sl` | Jump to a Slack channel or direct message, using your Slack MCP server (needs Bun) |
 | [Solana Explorer](solana-explorer/) | `sol` | Open transactions, accounts, tokens and blocks |
+| [WhatsApp Chats](whatsapp-chats/) | `wa` | Open a WhatsApp chat with a person or group, or with any number |
 
 Org-, team- and account-specific values (hosts, org slugs, API keys) are workflow configuration, set in Alfred
 Preferences → Workflows → <workflow> → Configure Workflow. Alfred keeps them in each workflow's `prefs.plist`,
